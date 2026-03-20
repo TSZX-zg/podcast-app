@@ -1,31 +1,31 @@
 {
   "version": "1.0.0",
   "name": "播客精选",
-  "description": "简洁好用的离线播客应用",
-  "updateUrl": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/config.json",
+  "description": "简洁好用的播客收听应用",
+  "updateUrl": "https://raw.githubusercontent.com/TSZX-zg/podcast-config/main/config.json",
   "podcasts": [
     {
-      "id": "storyfm",
+      "id": "1",
       "title": "故事FM",
       "author": "故事FM",
-      "description": "让故事被更多人听到。用你的声音，讲述你的故事。",
+      "description": "让故事被更多人听到。用你的声音，讲述你的故事",
       "coverUrl": "https://files.lizhi.fm/images/podcast/cover/2596468875623882754_l.jpg",
       "feedUrl": "https://feeds.lizhi.fm/lizhifm/feed",
       "category": "故事",
       "featured": true
     },
     {
-      "id": "huzuoyou",
+      "id": "2",
       "title": "忽左忽右",
       "author": "忽左忽右",
-      "description": "一档关于咖啡馆闲聊的播客节目，聊历史，聊人文，聊一切有趣的事。",
+      "description": "一档关于咖啡馆闲聊的播客节目，聊历史，聊人文，聊一切有趣的事",
       "coverUrl": "https://files.lizhi.fm/images/podcast/cover/2596468875623882754_l.jpg",
       "feedUrl": "https://feeds.feedburner.com/ridgefml",
       "category": "人文",
       "featured": true
     },
     {
-      "id": "jintan",
+      "id": "3",
       "title": "津津乐道",
       "author": "津津乐道",
       "description": "一档分享生活和技术干货的播客节目",
@@ -35,17 +35,17 @@
       "featured": false
     },
     {
-      "id": "random",
+      "id": "4",
       "title": "随机波动",
       "author": "随机波动",
-      "description": "三位女性媒体人的漫谈节目，聊文化，聊社会，聊一切值得探讨的话题。",
+      "description": "三位女性媒体人的漫谈节目，聊文化，聊社会，聊一切值得探讨的话题",
       "coverUrl": "https://is5.mzstatic.com/image/thumb/Podcasts125/v4/4a/61/f2/4a61f243-6c89-1a7a-51ae-7715f1a7be6a/mza_18579646216653794647.jpg/600x600bb.jpg",
-      "feedUrl": "https://feeds.feedburner.com/ridgefml",
+      "feedUrl": "https://feeds.feedburner.com/randomfml",
       "category": "人文",
       "featured": true
     },
     {
-      "id": "ytdl",
+      "id": "5",
       "title": "硬核电台",
       "author": "硬核电台",
       "description": "分享硬核的科技和游戏内容",
@@ -55,14 +55,5 @@
       "featured": false
     }
   ],
-  "categories": [
-    "全部",
-    "故事",
-    "人文",
-    "科技",
-    "商业",
-    "教育",
-    "娱乐",
-    "健康"
-  ]
+  "categories": ["全部", "故事", "人文", "科技", "商业", "教育", "娱乐", "健康"]
 }
